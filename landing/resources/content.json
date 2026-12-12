@@ -1,0 +1,220 @@
+{
+  "lastReviewed": "2026-12-12",
+  "pages": [
+    {
+      "slug": "",
+      "file": "hub.html",
+      "title": "EU AI Act Resources: Logging, High-Risk, Timeline, FRIA | aiLedger (AI Ledger)",
+      "description": "Free, regularly reviewed EU AI Act resources from aiLedger (AI Ledger): an Article 12 logging checklist, a high-risk classifier, the post-Omnibus timeline, and an Article 27 FRIA guide.",
+      "headline": "EU AI Act resources",
+      "eyebrow": "Resources",
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "sources": [
+        "aiact",
+        "omnibus",
+        "art6draft",
+        "art12",
+        "art27"
+      ]
+    },
+    {
+      "slug": "eu-ai-act-article-12-logging-checklist",
+      "file": "article-12-checklist.html",
+      "title": "EU AI Act Article 12 Logging Checklist (2026) | aiLedger (AI Ledger)",
+      "description": "What EU AI Act Article 12 record-keeping actually requires, plus the Article 19 and 26(6) retention rules, as a checklist you can run against your own AI system's logs.",
+      "headline": "EU AI Act Article 12 logging checklist",
+      "eyebrow": "Checklist",
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "sources": [
+        "art12",
+        "art13",
+        "art19",
+        "art21",
+        "art26",
+        "aiact",
+        "omnibus"
+      ]
+    },
+    {
+      "slug": "is-my-ai-system-high-risk",
+      "file": "high-risk-classifier.html",
+      "title": "Is My AI System High-Risk Under the EU AI Act? Free Classifier | aiLedger (AI Ledger)",
+      "description": "Answer a few questions to see whether your AI system is likely high-risk under Article 6 and Annex III of the EU AI Act, which obligations follow, and when they apply.",
+      "headline": "Is my AI system high-risk under the EU AI Act?",
+      "eyebrow": "Classifier",
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "sources": [
+        "art6",
+        "annex3",
+        "art6draft",
+        "art27",
+        "aiact",
+        "omnibus"
+      ]
+    },
+    {
+      "slug": "eu-ai-act-timeline",
+      "file": "timeline.html",
+      "title": "EU AI Act Timeline After the Digital Omnibus: Every Date | aiLedger (AI Ledger)",
+      "description": "Every EU AI Act application date as amended by the Digital Omnibus (Regulation (EU) 2026/1744), including the move of Annex III high-risk obligations to 2 December 2027.",
+      "headline": "EU AI Act timeline",
+      "eyebrow": "Tracker",
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "sources": [
+        "aiact",
+        "omnibus",
+        "art6draft",
+        "art27"
+      ]
+    },
+    {
+      "slug": "fria-article-27-guide",
+      "file": "fria-guide.html",
+      "title": "EU AI Act FRIA Guide: Article 27 Fundamental Rights Impact Assessment | aiLedger (AI Ledger)",
+      "description": "Who must carry out a fundamental rights impact assessment under Article 27 of the EU AI Act, when, what it must contain, and a free worksheet to draft one.",
+      "headline": "Article 27 FRIA guide",
+      "eyebrow": "Guide",
+      "dateModified": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "sources": [
+        "art27",
+        "art26",
+        "annex3",
+        "aiact",
+        "omnibus"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2024-08-01",
+      "title": "AI Act enters into force",
+      "detail": "Regulation (EU) 2024/1689 takes effect. Its obligations then apply in stages.",
+      "source": "aiact"
+    },
+    {
+      "date": "2025-02-02",
+      "title": "Prohibited practices and AI literacy",
+      "detail": "The Article 5 bans apply, as does the Article 4 AI literacy duty for providers and deployers.",
+      "source": "aiact"
+    },
+    {
+      "date": "2025-08-02",
+      "title": "General-purpose AI models",
+      "detail": "Obligations for providers of general-purpose AI models (Articles 51 to 56) apply, along with the governance and penalty framework.",
+      "source": "aiact"
+    },
+    {
+      "date": "2026-07-27",
+      "title": "Digital Omnibus on AI in force",
+      "detail": "Regulation (EU) 2026/1744 amends the AI Act: high-risk dates move, Article 4 becomes a duty to take measures supporting AI literacy, and SME relief extends to small mid-caps.",
+      "source": "omnibus"
+    },
+    {
+      "date": "2026-08-02",
+      "title": "Transparency obligations",
+      "detail": "Article 50 duties apply (telling people they are interacting with AI, marking synthetic content). The Commission's power to fine general-purpose AI model providers also starts.",
+      "source": "omnibus"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Two new prohibitions",
+      "detail": "The Omnibus bans AI systems that generate non-consensual intimate imagery or child sexual abuse material (Article 5(1)(ba) and (bb)). The grace period for Article 50(2) marking of systems already on the market before 2 August 2026 ends.",
+      "source": "omnibus"
+    },
+    {
+      "date": "2027-08-02",
+      "title": "Sandboxes and legacy GPAI models",
+      "detail": "National AI regulatory sandboxes must be operational. General-purpose AI models placed on the market before 2 August 2025 must comply.",
+      "source": "omnibus"
+    },
+    {
+      "date": "2027-12-02",
+      "title": "High-risk obligations: Annex III systems",
+      "detail": "Stand-alone high-risk systems (employment, credit scoring, education, essential services and the other Annex III areas) must meet the high-risk requirements, including Article 12 logging, Article 19 and 26(6) log retention and the Article 27 FRIA. Moved from 2 August 2026 by the Omnibus.",
+      "source": "omnibus",
+      "highlight": true
+    },
+    {
+      "date": "2028-08-02",
+      "title": "High-risk obligations: Annex I products",
+      "detail": "AI that is a safety component of, or is itself, a product under the EU product laws in Annex I (medical devices, machinery, toys and others). Moved from 2 August 2027 by the Omnibus.",
+      "source": "omnibus"
+    }
+  ],
+  "watchlist": [
+    {
+      "key": "art6-guidelines",
+      "item": "Commission guidelines on high-risk classification (Article 6(5))",
+      "status": "Draft published 19 May 2026; consultation closed 23 July 2026. The Commission has said it will adopt the final version by the end of 2026.",
+      "source": "art6draft"
+    },
+    {
+      "key": "fria-template",
+      "item": "AI Office FRIA questionnaire template (Article 27(5))",
+      "status": "Draft template and explanatory notice published for consultation on 16 November 2026. Not yet final.",
+      "source": "art27"
+    }
+  ],
+  "sources": [
+    {
+      "id": "aiact",
+      "title": "Regulation (EU) 2024/1689 (AI Act), EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    },
+    {
+      "id": "omnibus",
+      "title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI), EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+    },
+    {
+      "id": "art6draft",
+      "title": "Draft Commission guidelines on the classification of high-risk AI systems",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/draft-commission-guidelines-classification-high-risk-ai-systems"
+    },
+    {
+      "id": "art6",
+      "title": "Article 6, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+    },
+    {
+      "id": "annex3",
+      "title": "Annex III, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3"
+    },
+    {
+      "id": "art12",
+      "title": "Article 12, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-12"
+    },
+    {
+      "id": "art13",
+      "title": "Article 13, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13"
+    },
+    {
+      "id": "art19",
+      "title": "Article 19, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-19"
+    },
+    {
+      "id": "art21",
+      "title": "Article 21, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-21"
+    },
+    {
+      "id": "art26",
+      "title": "Article 26, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26"
+    },
+    {
+      "id": "art27",
+      "title": "Article 27, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27"
+    }
+  ]
+}

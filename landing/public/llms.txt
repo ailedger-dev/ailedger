@@ -9,6 +9,7 @@ The company’s scientific ambitions include AI-assisted molecular discovery, un
 Connecting what we know. Changing what comes next.
 
 Contact: jake@ailedger.dev
+EU AI Act resources: https://ailedger.dev/resources/ (Article 12 logging checklist, high-risk classifier, timeline after the Digital Omnibus, Article 27 FRIA guide)
 Charter: https://ailedger.dev/charter/
 Source: https://github.com/ailedger-dev/ailedger
 Open context standard: https://adna.network

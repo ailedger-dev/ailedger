@@ -1,0 +1,96 @@
+<p class="lede">A fundamental rights impact assessment (FRIA) is the EU AI Act's check, done by certain deployers <em>before</em> they first use a high-risk AI system, on how that system could affect people's rights. This guide covers who has to do one, when, and what it must contain, and ends with a worksheet you can fill in and download.</p>
+
+<h2 id="who">Who must carry out a FRIA</h2>
+<p>Article 27(1) applies to deployers of high-risk systems under Article 6(2), meaning the Annex III uses. It does <strong>not</strong> apply to every deployer, and providers have no FRIA duty unless they also deploy. Three groups are covered:</p>
+<ol>
+  <li><strong>Bodies governed by public law</strong>, for any Annex III high-risk system except critical infrastructure (Annex III, point 2). Think government departments, local and regional authorities and other public bodies.</li>
+  <li><strong>Private entities providing public services</strong>, on the same terms. The recitals give education, healthcare, social services, housing and the administration of justice as examples.</li>
+  <li><strong>Any deployer of credit-scoring or life and health insurance pricing systems</strong> (Annex III, points 5(b) and 5(c)), public or private.</li>
+</ol>
+<div class="callout"><p>Not sure whether the system is high-risk in the first place? Start with the <a href="/resources/is-my-ai-system-high-risk/">high-risk classifier</a>. It also tells you whether a FRIA follows.</p></div>
+
+<h2 id="when">When</h2>
+<ul>
+  <li><strong>Before first use.</strong> The assessment covers the first use of the system (Article 27(2)).</li>
+  <li><strong>Reuse is allowed.</strong> In similar cases you may rely on an earlier FRIA, or on one the provider carried out.</li>
+  <li><strong>Keep it current.</strong> If any element listed below changes or stops being accurate, update the assessment.</li>
+  <li><strong>From when?</strong> Article 27 applies along with the Annex III high-risk regime, from <strong><time datetime="{{HIGH_RISK_ISO}}">{{HIGH_RISK_DATE}}</time></strong> after the Digital Omnibus delay. A system you plan to have in use on that date needs its FRIA done before then.</li>
+</ul>
+
+<h2 id="contents">What it must contain</h2>
+<p>Article 27(1) lists six elements:</p>
+<div class="table-wrap"><table>
+  <thead><tr><th scope="col">Element</th><th scope="col">What to describe</th></tr></thead>
+  <tbody>
+    <tr><td class="date">(a) Process</td><td>The deployer's processes in which the system will be used, in line with its intended purpose.</td></tr>
+    <tr><td class="date">(b) Time and frequency</td><td>The period of time within which, and how often, the system is intended to be used.</td></tr>
+    <tr><td class="date">(c) Who is affected</td><td>The categories of people and groups likely to be affected by its use in this specific context.</td></tr>
+    <tr><td class="date">(d) Risks of harm</td><td>The specific risks of harm likely to affect those categories, taking into account the information the provider gives under Article 13.</td></tr>
+    <tr><td class="date">(e) Human oversight</td><td>How the human oversight measures are implemented, following the instructions for use.</td></tr>
+    <tr><td class="date">(f) If risks materialise</td><td>The measures to take if those risks materialise, including internal governance and complaint mechanisms.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="notify">Notifying the authority</h2>
+<p>Once the assessment is done, the deployer notifies the market surveillance authority of its results by submitting the filled-in template described in Article 27(5) (Article 27(3)). The exemption in Article 46(1), for exceptional reasons such as public security or protection of life and health, can lift this duty.</p>
+<p><strong>Template status:</strong> {{WATCH:fria-template}} Until the final version is adopted, structuring your assessment around the six elements above is the safe approach. That is what the worksheet below does.</p>
+
+<h2 id="dpia">FRIA and DPIA</h2>
+<p>If a data protection impact assessment under Article 35 of the GDPR (or Article 27 of Directive (EU) 2016/680) already covers some of these points, the FRIA complements it rather than repeating it (Article 27(4)). In practice, run them together, cross-reference the DPIA, and spend the FRIA's effort on rights the DPIA doesn't reach, such as non-discrimination, access to services and effective remedy.</p>
+
+<h2 id="logs">Where logs come in</h2>
+<p>Elements (e) and (f) are promises: that a person oversees the system, and that you'll act when harm appears. Logs are how you keep those promises and prove you did. Under Article 26(6) deployers keep the system's logs for at least six months, and a record of each decision with the human action taken on it is the most direct evidence that oversight worked. See the <a href="/resources/eu-ai-act-article-12-logging-checklist/">Article 12 logging checklist</a>.</p>
+
+<h2 id="worksheet">FRIA worksheet</h2>
+<p>Draft your assessment here. Nothing is uploaded. Your text stays in this browser, and you can download it as a Markdown file to drop into your own documents.</p>
+<form id="fria">
+  <label class="field"><span class="t">System and deployer</span><span class="d">Name the AI system, its provider and version, and your organisation.</span><textarea name="system"></textarea></label>
+  <label class="field"><span class="t">(a) Process</span><span class="d">Which of your processes will use the system, and for what decision or task? How does that match the provider's stated intended purpose?</span><textarea name="a"></textarea></label>
+  <label class="field"><span class="t">(b) Time and frequency</span><span class="d">From when, for how long, and how often? Continuous, per application, seasonal?</span><textarea name="b"></textarea></label>
+  <label class="field"><span class="t">(c) Who is affected</span><span class="d">Which people and groups does it affect, directly or indirectly? Note any vulnerable groups, such as children, people with disabilities, or people in financial difficulty.</span><textarea name="c"></textarea></label>
+  <label class="field"><span class="t">(d) Risks of harm</span><span class="d">For each group: which rights could be harmed (non-discrimination, privacy, access to services, effective remedy and others), how likely, and how severe? Use the provider's Article 13 information on accuracy and limitations.</span><textarea name="d"></textarea></label>
+  <label class="field"><span class="t">(e) Human oversight</span><span class="d">Who oversees the system, with what training and authority? When can they override or stop it, and how is that recorded?</span><textarea name="e"></textarea></label>
+  <label class="field"><span class="t">(f) If risks materialise</span><span class="d">Escalation path, suspension criteria, how affected people can complain and get a decision reviewed, and who is accountable internally.</span><textarea name="f"></textarea></label>
+  <label class="field"><span class="t">Links to other assessments</span><span class="d">Reference any DPIA and the provider's documentation you relied on.</span><textarea name="links"></textarea></label>
+</form>
+<div class="btn-row">
+  <button class="btn btn--primary" type="button" id="dl">Download as Markdown</button>
+  <button class="btn" type="button" onclick="window.print()">Print or save as PDF</button>
+  <button class="btn" type="button" id="clear">Clear</button>
+</div>
+
+<script>
+(() => {
+  const KEY = 'ailedger:fria-worksheet:v1';
+  const form = document.getElementById('fria');
+  const fields = [...form.querySelectorAll('textarea')];
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { saved = {}; }
+  fields.forEach((f) => { f.value = saved[f.name] || ''; });
+  form.addEventListener('input', () => {
+    const state = {};
+    fields.forEach((f) => { state[f.name] = f.value; });
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* storage unavailable */ }
+  });
+  document.getElementById('clear').addEventListener('click', () => {
+    fields.forEach((f) => { f.value = ''; });
+    try { localStorage.removeItem(KEY); } catch { /* storage unavailable */ }
+  });
+  document.getElementById('dl').addEventListener('click', () => {
+    const md = ['# Fundamental rights impact assessment (EU AI Act, Article 27)', '',
+      `_Drafted ${new Date().toISOString().slice(0, 10)} with the worksheet at https://ailedger.dev/resources/fria-article-27-guide/. Not legal advice._`, ''];
+    fields.forEach((f) => {
+      const label = f.closest('label').querySelector('.t').textContent;
+      md.push(`## ${label}`, '', f.value.trim() || '_To complete._', '');
+    });
+    const blob = new Blob([md.join('\n')], { type: 'text/markdown' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'fria-article-27.md';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+})();
+</script>

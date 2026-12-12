@@ -1,0 +1,265 @@
+<p class="lede">Article 6 of the EU AI Act gives two routes to "high-risk": AI inside regulated products (Annex I), and AI used for one of the purposes listed in Annex III. Answer the questions below to see which route, if either, your system takes and what follows from it. It takes about two minutes and nothing you enter leaves your browser.</p>
+
+<div class="callout">
+  <p><strong>Two cautions.</strong> Classification depends on the system's <em>intended purpose</em>, as the provider describes it in the instructions for use, marketing and technical documentation. And the Commission's classification guidelines are still a draft: {{WATCH:art6-guidelines}} Treat the answer below as a first pass, not a legal opinion.</p>
+</div>
+
+<form id="classifier" novalidate>
+
+<section class="step" id="s-role">
+  <p class="n">Question 1 of 5</p>
+  <p class="q">What is your role with this AI system?</p>
+  <fieldset>
+    <legend class="visually-hidden">Role</legend>
+    <label class="opt"><input type="radio" name="role" value="provider" /><span>Provider<small>You develop it, or have it developed, and put it on the market or into service under your own name.</small></span></label>
+    <label class="opt"><input type="radio" name="role" value="deployer" /><span>Deployer<small>You use someone else's system under your authority, in a professional capacity.</small></span></label>
+    <label class="opt"><input type="radio" name="role" value="both" /><span>Both<small>You build it and also use it yourself.</small></span></label>
+  </fieldset>
+  <div class="btn-row"><button class="btn btn--primary" type="button" data-next="s-annex1">Continue</button></div>
+</section>
+
+<section class="step" id="s-annex1" hidden>
+  <p class="n">Question 2 of 5 · Annex I route</p>
+  <p class="q">Is the AI system a safety component of a regulated product, or a regulated product itself, that needs a third-party conformity assessment?</p>
+  <p>The products are those covered by the EU laws in Annex I: medical and in vitro diagnostic devices, machinery, toys, lifts, radio equipment, vehicles, aviation and others. "Safety component" means its failure could endanger health or safety. Since the Digital Omnibus, AI used only for things like user assistance, efficiency or quality control doesn't count as a safety component.</p>
+  <fieldset>
+    <legend class="visually-hidden">Annex I</legend>
+    <label class="opt"><input type="radio" name="annex1" value="yes" /><span>Yes</span></label>
+    <label class="opt"><input type="radio" name="annex1" value="no" /><span>No, or not a product at all</span></label>
+  </fieldset>
+  <div class="btn-row"><button class="btn" type="button" data-back="s-role">Back</button><button class="btn btn--primary" type="button" data-next="s-annex3">Continue</button></div>
+</section>
+
+<section class="step" id="s-annex3" hidden>
+  <p class="n">Question 3 of 5 · Annex III route</p>
+  <p class="q">Is the system intended for any of these uses?</p>
+  <p>Tick everything that applies. The wording is condensed from Annex III, and the exclusions noted come from the Annex itself.</p>
+  <fieldset>
+    <legend>1. Biometrics, where permitted by law</legend>
+    <label class="opt"><input type="checkbox" name="a3" value="1a" /><span>Remote biometric identification<small>Excludes verification that only confirms a person is who they claim to be.</small></span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="1b" /><span>Biometric categorisation by sensitive or protected characteristics</span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="1c" /><span>Emotion recognition</span></label>
+  </fieldset>
+  <fieldset>
+    <legend>2. Critical infrastructure</legend>
+    <label class="opt"><input type="checkbox" name="a3" value="2" /><span>Safety component in managing critical digital infrastructure, road traffic, or the supply of water, gas, heating or electricity</span></label>
+  </fieldset>
+  <fieldset>
+    <legend>3. Education and vocational training</legend>
+    <label class="opt"><input type="checkbox" name="a3" value="3a" /><span>Deciding admission or assignment to institutions</span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="3b" /><span>Evaluating learning outcomes, including to steer the learning process</span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="3c" /><span>Assessing the level of education a person will receive or can access</span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="3d" /><span>Monitoring and detecting prohibited behaviour during tests</span></label>
+  </fieldset>
+  <fieldset>
+    <legend>4. Employment and workers management</legend>
+    <label class="opt"><input type="checkbox" name="a3" value="4a" /><span>Recruitment or selection<small>Targeted job ads, filtering applications, evaluating candidates.</small></span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="4b" /><span>Decisions affecting work relationships<small>Promotion, termination, allocating tasks based on behaviour or personal traits, monitoring and evaluating performance.</small></span></label>
+  </fieldset>
+  <fieldset>
+    <legend>5. Essential private and public services</legend>
+    <label class="opt"><input type="checkbox" name="a3" value="5a" /><span>Public authorities assessing eligibility for essential public benefits and services, including healthcare</span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="5b" /><span>Creditworthiness or credit scoring of people<small>Excludes systems used to detect financial fraud.</small></span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="5c" /><span>Risk assessment and pricing for life and health insurance</span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="5d" /><span>Evaluating and classifying emergency calls, dispatching emergency services, or emergency patient triage</span></label>
+  </fieldset>
+  <fieldset>
+    <legend>6. Law enforcement, where permitted</legend>
+    <label class="opt"><input type="checkbox" name="a3" value="6" /><span>Victim risk assessment, polygraphs and similar tools, evaluating evidence reliability, assessing offending or reoffending risk, or profiling in criminal investigations</span></label>
+  </fieldset>
+  <fieldset>
+    <legend>7. Migration, asylum and border control, where permitted</legend>
+    <label class="opt"><input type="checkbox" name="a3" value="7" /><span>Polygraphs and similar tools, assessing risks posed by people, examining asylum, visa or residence applications, or detecting and identifying people<small>Excludes verification of travel documents.</small></span></label>
+  </fieldset>
+  <fieldset>
+    <legend>8. Justice and democratic processes</legend>
+    <label class="opt"><input type="checkbox" name="a3" value="8a" /><span>Helping a judicial authority (or alternative dispute resolution) research and interpret facts and law, or apply the law to facts</span></label>
+    <label class="opt"><input type="checkbox" name="a3" value="8b" /><span>Influencing the outcome of an election or referendum, or how people vote<small>Excludes tools for organising or logistics whose output people aren't directly exposed to.</small></span></label>
+  </fieldset>
+  <fieldset>
+    <label class="opt"><input type="checkbox" name="a3none" value="none" /><span>None of these</span></label>
+  </fieldset>
+  <div class="btn-row"><button class="btn" type="button" data-back="s-annex1">Back</button><button class="btn btn--primary" type="button" data-next="s-profiling">Continue</button></div>
+</section>
+
+<section class="step" id="s-profiling" hidden>
+  <p class="n">Question 4 of 5</p>
+  <p class="q">Does the system profile people?</p>
+  <p>Profiling means automated processing of personal data to evaluate aspects of a person, such as their work performance, economic situation, health, preferences, reliability, behaviour or location. Under Article 6(3), an Annex III system that profiles people is always high-risk.</p>
+  <fieldset>
+    <legend class="visually-hidden">Profiling</legend>
+    <label class="opt"><input type="radio" name="profiling" value="yes" /><span>Yes</span></label>
+    <label class="opt"><input type="radio" name="profiling" value="no" /><span>No</span></label>
+  </fieldset>
+  <div class="btn-row"><button class="btn" type="button" data-back="s-annex3">Back</button><button class="btn btn--primary" type="button" data-next="s-derogation">Continue</button></div>
+</section>
+
+<section class="step" id="s-derogation" hidden>
+  <p class="n">Question 5 of 5 · The Article 6(3) exception</p>
+  <p class="q">Does the system only do one of these, without materially influencing the outcome of decisions?</p>
+  <p>An Annex III system is not high-risk if it poses no significant risk of harm to health, safety or fundamental rights and meets at least one of these conditions. The Commission's draft guidance reads them narrowly. Calling a tool "assistive" in your terms of service is not enough.</p>
+  <fieldset>
+    <legend class="visually-hidden">Exception</legend>
+    <label class="opt"><input type="radio" name="derog" value="a" /><span>(a) A narrow procedural task<small>Example: turning unstructured documents into structured data, or sorting incoming documents into categories.</small></span></label>
+    <label class="opt"><input type="radio" name="derog" value="b" /><span>(b) Improving the result of a human activity already completed<small>Example: polishing the language of a document a person already wrote.</small></span></label>
+    <label class="opt"><input type="radio" name="derog" value="c" /><span>(c) Detecting decision-making patterns or deviations from earlier patterns<small>Only if it isn't meant to replace or influence the human assessment without proper human review.</small></span></label>
+    <label class="opt"><input type="radio" name="derog" value="d" /><span>(d) A preparatory task for an assessment relevant to the Annex III use<small>Example: indexing, searching or translating files before a person assesses them.</small></span></label>
+    <label class="opt"><input type="radio" name="derog" value="none" /><span>None of these, or it does influence the decision</span></label>
+  </fieldset>
+  <div class="btn-row"><button class="btn" type="button" data-back="s-profiling">Back</button><button class="btn btn--primary" type="button" data-next="s-deployer">Continue</button></div>
+</section>
+
+<section class="step" id="s-deployer" hidden>
+  <p class="n">One last thing</p>
+  <p class="q">Who will deploy the system?</p>
+  <p>This decides whether a fundamental rights impact assessment (FRIA) is needed under Article 27.</p>
+  <fieldset>
+    <legend class="visually-hidden">Deployer type</legend>
+    <label class="opt"><input type="radio" name="dtype" value="public" /><span>A body governed by public law<small>A government department, a local or regional authority, or a similar public body.</small></span></label>
+    <label class="opt"><input type="radio" name="dtype" value="publicservice" /><span>A private organisation providing a public service<small>Examples: outsourced healthcare, education, social housing or social services.</small></span></label>
+    <label class="opt"><input type="radio" name="dtype" value="private" /><span>Neither, or I don't know</span></label>
+  </fieldset>
+  <div class="btn-row"><button class="btn" type="button" data-back="s-derogation">Back</button><button class="btn btn--primary" type="button" data-next="result">See result</button></div>
+</section>
+
+</form>
+
+<div id="result" class="result" hidden aria-live="polite" tabindex="-1"></div>
+<div class="btn-row" id="restart-row" hidden><button class="btn" type="button" id="restart">Start again</button><button class="btn" type="button" onclick="window.print()">Print or save as PDF</button></div>
+
+<h2 id="how-it-works">How the test works</h2>
+<p>Under Article 6(1), an AI system is high-risk if it is a safety component of a product, or is itself a product, covered by the EU laws in Annex I and that product needs a third-party conformity assessment. Those obligations apply from 2 August 2028.</p>
+<p>Under Article 6(2), systems intended for the uses in Annex III are also high-risk. Article 6(3) then lets a provider conclude that an Annex III system is not high-risk when it poses no significant risk and does only a narrow procedural task, improves a completed human activity, detects patterns without replacing human review, or does preparatory work. Profiling of people overrides that exception. A provider relying on the exception must document the assessment before placing the system on the market, register it under Article 49(2), and show the documentation to authorities on request (Article 6(4)). Annex III obligations apply from <time datetime="{{HIGH_RISK_ISO}}">{{HIGH_RISK_DATE}}</time>.</p>
+
+<script>
+(() => {
+  const HIGH_RISK_DATE = '{{HIGH_RISK_DATE}}';
+  const form = document.getElementById('classifier');
+  const resultBox = document.getElementById('result');
+  const restartRow = document.getElementById('restart-row');
+  const steps = [...form.querySelectorAll('.step')];
+  const val = (n) => (form.querySelector(`input[name="${n}"]:checked`) || {}).value;
+  const a3 = () => [...form.querySelectorAll('input[name="a3"]:checked')].map((i) => i.value);
+
+  const show = (id) => {
+    steps.forEach((s) => { s.hidden = s.id !== id; });
+    const el = document.getElementById(id);
+    el.scrollIntoView({ block: 'start' });
+    const first = el.querySelector('input');
+    if (first) first.focus({ preventScroll: true });
+  };
+
+  // Decide which step follows, so irrelevant questions are skipped.
+  function nextFrom(id) {
+    if (id === 's-annex1') return val('annex1') === 'yes' ? 'result' : 's-annex3';
+    if (id === 's-annex3') return a3().length ? 's-profiling' : 'result';
+    const askDeployer = val('role') === 'provider' ? 'result' : 's-deployer';
+    if (id === 's-profiling') return val('profiling') === 'yes' ? askDeployer : 's-derogation';
+    if (id === 's-derogation') return val('derog') && val('derog') !== 'none' ? 'result' : askDeployer;
+    return null;
+  }
+  function needsAnswer(id) {
+    if (id === 's-role') return !val('role');
+    if (id === 's-annex1') return !val('annex1');
+    if (id === 's-annex3') return !a3().length && !form.querySelector('input[name="a3none"]:checked');
+    if (id === 's-profiling') return !val('profiling');
+    if (id === 's-derogation') return !val('derog');
+    if (id === 's-deployer') return !val('dtype');
+    return false;
+  }
+
+  form.addEventListener('change', (e) => {
+    if (e.target.name === 'a3none' && e.target.checked) form.querySelectorAll('input[name="a3"]').forEach((i) => { i.checked = false; });
+    if (e.target.name === 'a3' && e.target.checked) form.querySelector('input[name="a3none"]').checked = false;
+  });
+
+  form.addEventListener('click', (e) => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    const step = btn.closest('.step');
+    if (btn.dataset.back) { show(btn.dataset.back); return; }
+    if (!btn.dataset.next) return;
+    if (needsAnswer(step.id)) {
+      let note = step.querySelector('.need');
+      if (!note) { note = document.createElement('p'); note.className = 'need'; note.setAttribute('role', 'alert'); step.querySelector('.btn-row').before(note); }
+      note.textContent = 'Choose an answer to continue.';
+      return;
+    }
+    const nxt = nextFrom(step.id) || btn.dataset.next;
+    if (nxt === 'result') renderResult(); else show(nxt);
+  });
+
+  const li = (s) => `<li>${s}</li>`;
+  const link = (href, t) => `<a href="${href}">${t}</a>`;
+
+  function obligations(route) {
+    const role = val('role');
+    const out = [];
+    const prov = role === 'provider' || role === 'both';
+    const dep = role === 'deployer' || role === 'both';
+    if (prov) {
+      out.push(li('<strong>As provider:</strong> risk management, data governance, technical documentation, conformity assessment, CE marking, EU database registration, post-market monitoring and human oversight by design.'));
+      out.push(li(`<strong>Logging:</strong> build in automatic, lifetime event logging (Article 12) and keep the logs you control for at least six months (Article 19). ${link('/resources/eu-ai-act-article-12-logging-checklist/', 'Run the Article 12 checklist')}.`));
+    }
+    if (dep) {
+      out.push(li('<strong>As deployer:</strong> use the system according to its instructions, assign competent human oversight, monitor it in operation, and tell workers and affected people where the Act requires it (Article 26).'));
+      out.push(li(`<strong>Logging:</strong> keep the logs you control for at least six months (Article 26(6)). ${link('/resources/eu-ai-act-article-12-logging-checklist/', 'See the checklist')}.`));
+    }
+    if (route === 'annex3' && dep) {
+      const area = a3();
+      const finance = area.includes('5b') || area.includes('5c');
+      const publicDeployer = ['public', 'publicservice'].includes(val('dtype'));
+      const onlyInfra = area.length && area.every((x) => x === '2');
+      if (finance || (publicDeployer && !onlyInfra)) {
+        out.push(li(`<strong>FRIA required:</strong> carry out a fundamental rights impact assessment before first use and notify the market surveillance authority (Article 27). ${link('/resources/fria-article-27-guide/', 'Read the FRIA guide')}.`));
+      }
+    }
+    return out.join('');
+  }
+
+  function renderResult() {
+    let h = '';
+    if (val('annex1') === 'yes') {
+      h = `<p class="eyebrow">Result</p><h2>Likely high-risk (Annex I route)</h2>
+        <p>As a safety component of, or as, a product that needs third-party conformity assessment under Annex I law, the system is high-risk under Article 6(1). The AI Act requirements are folded into that product's existing conformity assessment.</p>
+        <p><strong>When:</strong> from 2 August 2028, after the Digital Omnibus delay.</p><ul>${obligations('annex1')}</ul>`;
+    } else if (!a3().length) {
+      h = `<p class="eyebrow">Result</p><h2>Probably not high-risk</h2>
+        <p>On your answers, the system takes neither route in Article 6. The rest of the Act can still apply:</p>
+        <ul>${li('<strong>Article 4:</strong> take measures to support AI literacy among the people who operate it.')}
+        ${li('<strong>Article 50:</strong> if it interacts with people or generates synthetic content, transparency duties apply from 2 August 2026.')}
+        ${li('<strong>Article 5:</strong> make sure it isn’t a prohibited practice, including the two bans added from 2 December 2026.')}</ul>
+        <p>Re-check if its intended purpose changes. Moving into an Annex III use later makes it high-risk.</p>`;
+    } else if (val('profiling') === 'yes') {
+      h = `<p class="eyebrow">Result</p><h2>High-risk (Annex III, profiling)</h2>
+        <p>Because the system profiles people, the Article 6(3) exception can't apply. It is high-risk under Article 6(2).</p>
+        <p><strong>When:</strong> from ${HIGH_RISK_DATE}.</p><ul>${obligations('annex3')}</ul>`;
+    } else if (val('derog') && val('derog') !== 'none') {
+      h = `<p class="eyebrow">Result</p><h2>Possibly not high-risk, with conditions</h2>
+        <p>You've described an Annex III use that may fall within the Article 6(3) exception, condition (${val('derog')}). That's a judgement the provider has to make and defend:</p>
+        <ul>${li('Document the assessment <strong>before</strong> placing the system on the market or into service (Article 6(4)).')}
+        ${li('Register the system in the EU database under Article 49(2).')}
+        ${li('Hand the documentation to national authorities on request. If they disagree, the full high-risk regime applies.')}
+        ${li('Re-check against the Commission’s final guidelines once they are adopted.')}</ul>
+        <p>Keeping decision logs anyway is cheap insurance: they are your evidence that the system really doesn't steer outcomes.</p>`;
+    } else {
+      h = `<p class="eyebrow">Result</p><h2>Likely high-risk (Annex III)</h2>
+        <p>The system is intended for an Annex III use and the Article 6(3) exception doesn't appear to apply, so it is high-risk under Article 6(2).</p>
+        <p><strong>When:</strong> from ${HIGH_RISK_DATE}.</p><ul>${obligations('annex3')}</ul>`;
+    }
+    h += '<p class="fine">A first-pass reading of Articles 6 and 27 and Annex III. Not legal advice.</p>';
+    steps.forEach((s) => { s.hidden = true; });
+    resultBox.innerHTML = h;
+    resultBox.hidden = false;
+    restartRow.hidden = false;
+    resultBox.focus();
+  }
+
+  document.getElementById('restart').addEventListener('click', () => {
+    form.reset();
+    resultBox.hidden = true;
+    restartRow.hidden = true;
+    show('s-role');
+  });
+})();
+</script>

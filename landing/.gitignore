@@ -15,6 +15,9 @@ dist-ssr
 # Generated at build time from ailedger-dev/charter (scripts/build-charter.mjs)
 public/charter/index.html
 
+# Generated at build time from resources/ (scripts/build-resources.mjs)
+public/resources/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

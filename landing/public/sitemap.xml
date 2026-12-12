@@ -3,5 +3,10 @@
   <url><loc>https://ailedger.dev/</loc><lastmod>2026-12-12</lastmod><priority>1.0</priority></url>
   <url><loc>https://ailedger.dev/charter/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://ailedger.dev/privacy/</loc><lastmod>2026-12-12</lastmod><priority>0.3</priority></url>
+  <url><loc>https://ailedger.dev/resources/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ailedger.dev/resources/eu-ai-act-article-12-logging-checklist/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ailedger.dev/resources/is-my-ai-system-high-risk/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ailedger.dev/resources/eu-ai-act-timeline/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://ailedger.dev/resources/fria-article-27-guide/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
   <url><loc>https://ailedger.dev/llms.txt</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
 </urlset>

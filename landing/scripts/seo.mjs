@@ -12,6 +12,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
 const config = JSON.parse(readFileSync(join(root, "seo.config.json"), "utf8"));
 const today = new Date().toISOString().slice(0, 10);
+const resources = JSON.parse(readFileSync(join(root, "resources", "content.json"), "utf8"));
+const resourceLoc = (page) => `https://ailedger.dev/resources/${page.slug ? `${page.slug}/` : ""}`;
 
 const read = (p) => readFileSync(join(dist, p), "utf8");
 const write = (p, s) => writeFileSync(join(dist, p), s);
@@ -44,6 +46,16 @@ function stamp() {
       `(<loc>${loc.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc><lastmod>)[^<]*(</lastmod>)`,
     );
     sitemap = sitemap.replace(re, `$1${today}$2`);
+  }
+  // /resources pages: lastmod is each page's real dateModified from
+  // resources/content.json (not the deploy date), so it only moves when the
+  // content does.
+  for (const page of resources.pages) {
+    const loc = resourceLoc(page).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    sitemap = sitemap.replace(
+      new RegExp(`(<loc>${loc}</loc><lastmod>)[^<]*(</lastmod>)`),
+      `$1${page.dateModified}$2`,
+    );
   }
   write("sitemap.xml", sitemap);
 
@@ -95,6 +107,20 @@ function check() {
       if (!existsSync(join(dist, rel)))
         errors.push(`sitemap: <loc> ${loc} has no file in dist (soft-404)`);
     }
+  }
+
+  // /resources: every page is built, listed in the sitemap, and self-canonical.
+  for (const page of resources.pages) {
+    const loc = resourceLoc(page);
+    const file = join(dist, "resources", page.slug, "index.html");
+    if (!existsSync(file)) {
+      errors.push(`resources: ${loc} was not built (${file})`);
+      continue;
+    }
+    if (!locs.includes(loc)) errors.push(`resources: ${loc} missing from sitemap.xml`);
+    const built = readFileSync(file, "utf8");
+    if (getCanonical(built) !== loc) errors.push(`resources: ${loc} canonical is "${getCanonical(built)}"`);
+    if (getTitle(built) !== page.title.replace(/&/g, "&amp;")) errors.push(`resources: ${loc} title mismatch`);
   }
 
   if (errors.length) {

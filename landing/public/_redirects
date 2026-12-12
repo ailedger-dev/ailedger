@@ -9,6 +9,13 @@
 # Privacy policy (static, canonical at trailing slash)
 /privacy       /privacy/  301
 
+# EU AI Act resources (static; canonical at trailing slash)
+/resources                                          /resources/                                          301
+/resources/eu-ai-act-article-12-logging-checklist   /resources/eu-ai-act-article-12-logging-checklist/   301
+/resources/is-my-ai-system-high-risk                /resources/is-my-ai-system-high-risk/                301
+/resources/eu-ai-act-timeline                       /resources/eu-ai-act-timeline/                       301
+/resources/fria-article-27-guide                    /resources/fria-article-27-guide/                    301
+
 # Internal sign-in entry: the app launcher (Jake 2026-10-14)
 /login    https://start.ailedger.dev/  302
 
