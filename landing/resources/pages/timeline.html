@@ -1,0 +1,45 @@
+<p class="lede">Every application date in the EU AI Act, updated for the Digital Omnibus on AI. The Omnibus, Regulation (EU) 2026/1744, entered into force on 27 July 2026 and pushed the main high-risk deadlines back by 16 months for stand-alone systems and 12 months for AI inside regulated products.</p>
+
+<div class="callout callout--accent" id="countdown-box" data-target="{{HIGH_RISK_ISO}}">
+  <p class="eyebrow">Annex III high-risk obligations apply in</p>
+  <div class="countdown" aria-live="polite">
+    <div><span class="num" id="cd-days">–</span><span class="unit">days</span></div>
+    <div><span class="num" id="cd-months">–</span><span class="unit">months (approx.)</span></div>
+  </div>
+  <p>From <strong><time datetime="{{HIGH_RISK_ISO}}">{{HIGH_RISK_DATE}}</time></strong>, providers and deployers of high-risk systems in areas like hiring, credit scoring, education and essential public services must meet the full high-risk regime.</p>
+</div>
+
+<h2 id="dates">All dates</h2>
+{{TIMELINE_TABLE}}
+
+<h2 id="what-moved">What the Digital Omnibus changed</h2>
+<ul>
+  <li><strong>Annex III high-risk systems</strong> move from 2 August 2026 to 2 December 2027.</li>
+  <li><strong>Annex I high-risk systems</strong> (AI in products such as medical devices and machinery) move from 2 August 2027 to 2 August 2028.</li>
+  <li><strong>AI literacy (Article 4)</strong> is now a duty to take measures supporting staff AI literacy, rather than to ensure a sufficient level of it. It still applies to every provider and deployer.</li>
+  <li><strong>Two new prohibitions</strong> apply from 2 December 2026: AI that generates non-consensual intimate imagery, and AI that generates child sexual abuse material.</li>
+  <li><strong>Small mid-caps</strong> (fewer than 750 staff) now share several SME reliefs, including lower fine caps and simplified documentation.</li>
+</ul>
+<p>What did <strong>not</strong> move: the 2025 bans and general-purpose AI obligations, the Article 50 transparency duties from 2 August 2026, and the penalty ceilings (up to €35 million or 7% of worldwide turnover for prohibited practices).</p>
+
+<h2 id="pending">Still pending</h2>
+{{WATCHLIST}}
+
+<h2 id="next-steps">What to do with the extra time</h2>
+<p>The delay is a window, not a cancellation. If your system might be high-risk, work out its status first with the <a href="/resources/is-my-ai-system-high-risk/">high-risk classifier</a>, then check your logging against the <a href="/resources/eu-ai-act-article-12-logging-checklist/">Article 12 checklist</a>. Logging is the part that is hardest to bolt on later, because you can't go back and record decisions you didn't capture.</p>
+
+<script>
+(() => {
+  const box = document.getElementById('countdown-box');
+  if (!box) return;
+  const target = Date.parse(box.dataset.target + 'T00:00:00Z');
+  const days = Math.ceil((target - Date.now()) / 86400000);
+  document.getElementById('cd-days').textContent = days > 0 ? days.toLocaleString('en') : '0';
+  document.getElementById('cd-months').textContent = days > 0 ? Math.round(days / 30.44) : '0';
+  // Re-mark past rows by the reader's clock, in case the page is older than the build.
+  const today = new Date().toISOString().slice(0, 10);
+  document.querySelectorAll('tr[data-date]').forEach((tr) => {
+    if (tr.dataset.date < today) tr.classList.add('past');
+  });
+})();
+</script>

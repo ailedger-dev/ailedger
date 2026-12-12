@@ -1,0 +1,95 @@
+<p class="lede">Article 12 of the EU AI Act says high-risk AI systems must be able to record events automatically, for their whole lifetime. Articles 19 and 26(6) then say who keeps those logs and for how long. This checklist turns those rules into items you can tick off against your own system.</p>
+
+<div class="callout">
+  <p><strong>Does this apply to you?</strong> These duties cover <em>high-risk</em> AI systems. For stand-alone Annex III systems (hiring, credit scoring, education, essential services and so on) they apply from <strong><time datetime="{{HIGH_RISK_ISO}}">{{HIGH_RISK_DATE}}</time></strong>, and for AI inside Annex I products from 2 August 2028. Not sure whether your system is high-risk? Run the <a href="/resources/is-my-ai-system-high-risk/">high-risk classifier</a> first.</p>
+</div>
+
+<p>Items marked <span class="tag tag--req">Required</span> come straight from the text of the Act. Items marked <span class="tag tag--good">Good practice</span> aren't spelled out in the law, but they are what makes logs hold up when someone actually relies on them: an auditor, a market surveillance authority or a court. Your ticks are saved in this browser only.</p>
+
+<div class="progress" aria-live="polite"><span id="progress-text">0 of 0 done</span><div class="bar"><span id="progress-bar"></span></div><button class="btn" type="button" id="reset">Reset</button></div>
+
+<form id="checklist">
+<section class="check-group" aria-labelledby="g1">
+<h2 id="g1">1. The logging capability (Article 12(1))</h2>
+<label class="check"><input type="checkbox" name="cap-auto" /><span><span class="t">The system records events automatically <span class="tag tag--req">Required</span></span><span class="d">Logging has to be a technical capability of the system itself. Logs someone assembles by hand after the fact don't meet Article 12(1).</span></span></label>
+<label class="check"><input type="checkbox" name="cap-lifetime" /><span><span class="t">Logging covers the system's whole lifetime <span class="tag tag--req">Required</span></span><span class="d">That includes every model version and deployment, not only the launch configuration. Check that retraining or a model swap doesn't silently change or break what gets recorded.</span></span></label>
+<label class="check"><input type="checkbox" name="cap-describe" /><span><span class="t">The instructions for use explain how to collect, store and interpret the logs <span class="tag tag--req">Required, where relevant</span></span><span class="d">Article 13(3)(f) asks providers to describe the logging mechanisms so deployers can actually use them. If your customers can't find or read the logs, they can't meet their own duties.</span></span></label>
+</section>
+
+<section class="check-group" aria-labelledby="g2">
+<h2 id="g2">2. What the logs must make possible (Article 12(2))</h2>
+<p>The Act doesn't list fields for most systems. It defines logging by purpose: the records must let someone do three things.</p>
+<label class="check"><input type="checkbox" name="what-risk" /><span><span class="t">Spot risk situations and substantial modifications <span class="tag tag--req">Required</span></span><span class="d">Article 12(2)(a): events relevant to identifying situations that may present a risk under Article 79(1), or that amount to a substantial modification of the system.</span></span></label>
+<label class="check"><input type="checkbox" name="what-pmm" /><span><span class="t">Support the provider's post-market monitoring <span class="tag tag--req">Required</span></span><span class="d">Article 12(2)(b): the logs feed the Article 72 post-market monitoring system, so they need enough detail to show how the system performs once it's in real use.</span></span></label>
+<label class="check"><input type="checkbox" name="what-deployer" /><span><span class="t">Let deployers monitor the system in operation <span class="tag tag--req">Required</span></span><span class="d">Article 12(2)(c): deployers must monitor the system under Article 26(5), suspend it and tell the provider if it presents a risk. The logs are how they notice.</span></span></label>
+</section>
+
+<section class="check-group" aria-labelledby="g3">
+<h2 id="g3">3. Extra fields for remote biometric identification (Article 12(3))</h2>
+<p>Only for the systems in Annex III, point 1(a). If that isn't you, skip this group.</p>
+<label class="check"><input type="checkbox" name="bio-time" /><span><span class="t">The start and end date and time of each use <span class="tag tag--req">Required</span></span><span class="d"></span></span></label>
+<label class="check"><input type="checkbox" name="bio-db" /><span><span class="t">The reference database the input was checked against <span class="tag tag--req">Required</span></span><span class="d"></span></span></label>
+<label class="check"><input type="checkbox" name="bio-input" /><span><span class="t">The input data for which the search produced a match <span class="tag tag--req">Required</span></span><span class="d"></span></span></label>
+<label class="check"><input type="checkbox" name="bio-people" /><span><span class="t">Who verified the results <span class="tag tag--req">Required</span></span><span class="d">The identity of the natural persons involved in verifying results, as required by Article 14(5).</span></span></label>
+</section>
+
+<section class="check-group" aria-labelledby="g4">
+<h2 id="g4">4. Keeping the logs (Articles 19, 21 and 26(6))</h2>
+<label class="check"><input type="checkbox" name="keep-provider" /><span><span class="t">Providers keep the logs they control for at least six months <span class="tag tag--req">Required</span></span><span class="d">Article 19(1). The period must suit the system's intended purpose and can be longer, or shorter where other EU or national law, especially data protection law, says otherwise.</span></span></label>
+<label class="check"><input type="checkbox" name="keep-deployer" /><span><span class="t">Deployers keep the logs they control for at least six months <span class="tag tag--req">Required</span></span><span class="d">Article 26(6). If you run a provider's system on your own infrastructure, you probably control at least some of the logs, so this duty is yours.</span></span></label>
+<label class="check"><input type="checkbox" name="keep-fi" /><span><span class="t">Financial institutions file logs with their existing governance records <span class="tag tag--req">Required, if you're a financial institution</span></span><span class="d">Under Articles 19(2) and 26(6), banks and other regulated financial institutions keep the logs as part of the documentation their financial services rules already require.</span></span></label>
+<label class="check"><input type="checkbox" name="keep-authority" /><span><span class="t">You can hand logs to an authority on request <span class="tag tag--req">Required</span></span><span class="d">Under Article 21(2), providers must give a competent authority access to the logs they control on a reasoned request. Work out now how you'd export them, in what format, and how quickly.</span></span></label>
+<label class="check"><input type="checkbox" name="keep-gdpr" /><span><span class="t">Retention and content are squared with the GDPR <span class="tag tag--req">Required</span></span><span class="d">Logs often contain personal data. Document the lawful basis, minimise what you store and set deletion at the end of the retention period, unless something like a legal hold applies.</span></span></label>
+</section>
+
+<section class="check-group" aria-labelledby="g5">
+<h2 id="g5">5. Making the logs hold up</h2>
+<p>None of this is spelled out in Article 12, but a log is only worth what you can prove about it.</p>
+<label class="check"><input type="checkbox" name="gp-tamper" /><span><span class="t">Logs are tamper-evident <span class="tag tag--good">Good practice</span></span><span class="d">Append-only storage, hash-chaining each record to the previous one or write-once storage, so that any edit or deletion is detectable. A log you could have quietly edited is weak evidence.</span></span></label>
+<label class="check"><input type="checkbox" name="gp-time" /><span><span class="t">Timestamps come from a synchronised clock, in UTC <span class="tag tag--good">Good practice</span></span><span class="d">You need to be able to put events in order across services and compare them with what a person says happened.</span></span></label>
+<label class="check"><input type="checkbox" name="gp-version" /><span><span class="t">Every event records the model and configuration version <span class="tag tag--good">Good practice</span></span><span class="d">Without it you can't tell which version made a decision, or whether a change amounted to a substantial modification.</span></span></label>
+<label class="check"><input type="checkbox" name="gp-hash" /><span><span class="t">Inputs are referenced by hash where possible <span class="tag tag--good">Good practice</span></span><span class="d">Storing a cryptographic hash of the input instead of the raw data proves what the system saw while keeping personal data out of the log.</span></span></label>
+<label class="check"><input type="checkbox" name="gp-oversight" /><span><span class="t">Human oversight actions are logged too <span class="tag tag--good">Good practice</span></span><span class="d">Record overrides, approvals and stops alongside the model's outputs, so the record shows what the system decided and what people did about it.</span></span></label>
+<label class="check"><input type="checkbox" name="gp-access" /><span><span class="t">Access to the logs is controlled and itself logged <span class="tag tag--good">Good practice</span></span><span class="d">Limit who can read or export the logs, and keep a trail of who did.</span></span></label>
+<label class="check"><input type="checkbox" name="gp-verify" /><span><span class="t">Integrity is checked regularly, and someone outside the system can check it too <span class="tag tag--good">Good practice</span></span><span class="d">Run integrity verification on a schedule, and make sure an auditor can verify the chain offline without trusting your servers.</span></span></label>
+<label class="check"><input type="checkbox" name="gp-test" /><span><span class="t">The pipeline is tested for gaps <span class="tag tag--good">Good practice</span></span><span class="d">Fail loudly when logging fails. A system that keeps deciding while its log writer is down creates exactly the gap an investigator will ask about.</span></span></label>
+</section>
+</form>
+
+<div class="btn-row">
+  <button class="btn" type="button" onclick="window.print()">Print or save as PDF</button>
+</div>
+
+<h2 id="faq">Common questions</h2>
+<details><summary>Does Article 12 say which fields to log?</summary><p>Only for remote biometric identification (Article 12(3)). For everything else it defines logging by what the records must let you do: spot risks and substantial modifications, support post-market monitoring, and let deployers monitor operation. That's deliberate. It means you design your schema around those three purposes and document why.</p></details>
+<details><summary>Is six months the maximum retention?</summary><p>No, it's a minimum. Articles 19(1) and 26(6) say at least six months, appropriate to the system's intended purpose, unless other EU or national law provides otherwise. Sector rules or litigation risk often justify longer, and data protection law can push the other way.</p></details>
+<details><summary>Do these rules apply right now?</summary><p>Not yet for most systems. After the Digital Omnibus, Article 12 applies to Annex III high-risk systems from {{HIGH_RISK_DATE}} and to Annex I systems from 2 August 2028. See the <a href="/resources/eu-ai-act-timeline/">full timeline</a>. Logs can't be created retroactively, though, so the capability needs to exist before that date.</p></details>
+<details><summary>Do I need special software?</summary><p>No. The Act is technology-neutral. You need a reliable, automatic, lifetime logging capability and sensible retention. Tamper-evidence is good practice, not a legal requirement. aiLedger's <a href="https://github.com/ailedger-dev/ailedger">open-source record infrastructure</a> is one way to get hash-chained, independently verifiable decision records, but it's not the only one.</p></details>
+
+<script>
+(() => {
+  const KEY = 'ailedger:art12-checklist:v1';
+  const form = document.getElementById('checklist');
+  const boxes = [...form.querySelectorAll('input[type=checkbox]')];
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { saved = {}; }
+  boxes.forEach((b) => { b.checked = !!saved[b.name]; });
+  const update = () => {
+    const done = boxes.filter((b) => b.checked).length;
+    document.getElementById('progress-text').textContent = `${done} of ${boxes.length} done`;
+    document.getElementById('progress-bar').style.width = `${(done / boxes.length) * 100}%`;
+  };
+  form.addEventListener('change', () => {
+    const state = {};
+    boxes.forEach((b) => { if (b.checked) state[b.name] = 1; });
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* storage unavailable */ }
+    update();
+  });
+  document.getElementById('reset').addEventListener('click', () => {
+    boxes.forEach((b) => { b.checked = false; });
+    try { localStorage.removeItem(KEY); } catch { /* storage unavailable */ }
+    update();
+  });
+  update();
+})();
+</script>
