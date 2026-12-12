@@ -1,6 +1,6 @@
-# aiLedger
+# aiLedger (AI Ledger)
 
-aiLedger is building a shared, verifiable record of evidence, decisions and discoveries, so people and AI can build on each other’s work.
+aiLedger (also written AI Ledger; legal name AILedger, PBC) is building a shared, verifiable record of evidence, decisions and discoveries, so people and AI can build on each other’s work.
 
 Its open-source, append-only record is a foundation for collective intelligence. Alongside it, aiDNA is an open context standard for carrying understanding between efforts.
 
