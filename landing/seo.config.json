@@ -1,13 +1,13 @@
 {
-  "title": "aiLedger (AI Ledger) — Intelligence, accumulating.",
-  "description": "aiLedger (AI Ledger) — shared intelligence, built to accumulate. An open, verifiable record for ambitious engineers and scientists.",
+  "title": "aiLedger (AI Ledger): Tamper-evident audit logging for the EU AI Act",
+  "description": "aiLedger (AI Ledger) records every AI decision in a tamper-evident chain anyone can verify without us: audit logging for EU AI Act Article 12, with an open-source proxy, SDK and verifier.",
   "keywords": [
     "aiLedger",
     "AI Ledger",
-    "collective intelligence",
-    "scientific AI",
-    "verifiable records",
-    "aiDNA"
+    "EU AI Act",
+    "Article 12 logging",
+    "AI audit trail",
+    "tamper-evident logs"
   ],
   "canonical": "https://ailedger.dev/",
   "homepageLoc": "https://ailedger.dev/",
