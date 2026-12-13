@@ -100,8 +100,8 @@ become aware that would make these representations inaccurate in any respect.
 
 ## How to sign
 
-For now, signing is recorded by the CLA assistant on each pull request: a bot
-comments on Your first PR and You reply to accept. Corporate contributors (an
+For now, You accept by ticking the CLA checkboxes in the pull request template
+on Your first PR; a maintainer confirms acceptance before merging. Corporate contributors (an
 entity authorizing employees to contribute) should contact `ops@jvholdings.co`
 to execute a Corporate CLA before their employees' PRs are merged.
 
