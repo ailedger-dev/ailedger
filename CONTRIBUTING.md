@@ -13,8 +13,8 @@ For this dual-licensing model to hold, the project must own sufficient rights in
 every contribution. **Every contributor must agree to the Contributor License
 Agreement ([CLA.md](CLA.md)) before their pull request can be merged.**
 
-- **Individuals:** the CLA assistant bot will comment on your first pull request
-  and ask you to accept. Reply as instructed; it records your acceptance.
+- **Individuals:** tick the CLA checkboxes in the pull request template when you
+  open your first pull request. A maintainer confirms before merging.
 - **Companies:** if you are contributing on behalf of an employer, have an
   authorized signer email `ops@jvholdings.co` to execute a Corporate CLA before
   your employees open pull requests.
