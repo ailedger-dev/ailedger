@@ -1,15 +1,10 @@
 # aiLedger (AI Ledger)
 
-aiLedger (also written AI Ledger; legal name AILedger, PBC) is building a shared, verifiable record of evidence, decisions and discoveries, so people and AI can build on each other’s work.
+aiLedger (also written AI Ledger; legal name AILedger, PBC) makes tamper-evident audit logging for AI systems, built for the record-keeping duty in Article 12 of the EU AI Act.
 
-Its open-source, append-only record is a foundation for collective intelligence. Alongside it, aiDNA is an open context standard for carrying understanding between efforts.
-
-The company’s scientific ambitions include AI-assisted molecular discovery, understanding undiagnosed rare disease, preserving biological and climate data, and environmental investigation. These are ambitions, not claims of delivered clinical or environmental outcomes.
-
-Connecting what we know. Changing what comes next.
+An open-source proxy and SDK record each AI decision (input hash and model version) into an append-only hash chain. Anyone can verify the chain offline without an aiLedger account, and an open-source detection library examines recorded decisions for disparate outcomes and model drift.
 
 Contact: jake@ailedger.dev
 EU AI Act resources: https://ailedger.dev/resources/ (Article 12 logging checklist, high-risk classifier, timeline after the Digital Omnibus, Article 27 FRIA guide)
 Charter: https://ailedger.dev/charter/
 Source: https://github.com/ailedger-dev/ailedger
-Open context standard: https://adna.network
