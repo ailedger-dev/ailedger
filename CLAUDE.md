@@ -81,6 +81,6 @@ explicitly: flatten to match `/hiring`, or extend the system — a design call.
 
 Jake selected the collective-intelligence homepage ("Intelligence, accumulating.") and explicitly authorized publishing it and every subsequent requested website update to ailedger.dev. Complete relevant checks, use the PR → main → Cloudflare Pages path, and verify production after each update without asking again. This authorization is scoped to the website, not Workers or unrelated product changes.
 
-The scroll-driven interactive homepage was approved for production on 2026-09-09 after adding founder backgrounds. Its source is `landing/index.html` and `landing/scroll/`. Jake Joyner and Stanley Bishop are labeled Co-founder only; do not assign CEO or other executive responsibilities without explicit direction.
+The scroll-driven interactive homepage was approved for production on 2026-09-09 after adding founder backgrounds. Its source is `landing/index.html` and `landing/scroll/`. Jake Joyner is labeled Co-founder only; do not assign CEO or other executive responsibilities without explicit direction.
 
-Jake explicitly authorized restoring Stanley’s previous founder entry on 2026-09-10, superseding the earlier publication hold. Keep Stanley first and both founders labeled Co-founder, with their previously approved backgrounds.
+2026-12-26 (Jake): aiLedger wound down in December 2026. The site lists Jake Joyner only; do not restore any other founder entry, sales contact or fundraising copy. This replaces the 2026-09-10 founder-entry note.
