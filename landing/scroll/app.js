@@ -4,7 +4,7 @@ let scene;try{scene=mountCollective(canvas);if(canvas.dataset.renderState==='rea
 canvas.addEventListener('webglcontextlost',()=>world.classList.remove('ready'));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'),motion=document.querySelector('#motion');
 let paused=reduced.matches,scheduled=false,centers=[],current=0;
-const sections=[...document.querySelectorAll('.chapter')],links=[...document.querySelectorAll('.chapter-nav a')],names=['A tamper-evident record','Logs that hold up','Record, verify, monitor','Know what applies','The people building it','Get started'];
+const sections=[...document.querySelectorAll('.chapter')],links=[...document.querySelectorAll('.chapter-nav a')],names=['A tamper-evident record','Logs that hold up','Record, verify, monitor','Know what applies','The people building it','The code'];
 function pause(){scene?.setPaused(paused);document.body.classList.toggle('motion-paused',paused);motion.innerHTML=paused?'Play motion <span aria-hidden="true">▷</span>':'Pause motion <span aria-hidden="true">Ⅱ</span>';}
 motion.addEventListener('click',()=>{paused=!paused;pause();});reduced.addEventListener('change',e=>{paused=e.matches;pause();update();});pause();
 // Match chapter navigation to the visible copy, not the oversized scroll section.
