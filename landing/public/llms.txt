@@ -1,8 +1,10 @@
 # aiLedger (AI Ledger)
 
-aiLedger (also written AI Ledger; legal name AILedger, PBC) makes tamper-evident audit logging for AI systems, built for the record-keeping duty in Article 12 of the EU AI Act.
+aiLedger (also written AI Ledger; legal name AILedger, PBC) made tamper-evident audit logging for AI systems, built for the record-keeping duty in Article 12 of the EU AI Act.
 
 An open-source proxy and SDK record each AI decision (input hash and model version) into an append-only hash chain. Anyone can verify the chain offline without an aiLedger account, and an open-source detection library examines recorded decisions for disparate outcomes and model drift.
+
+Status: aiLedger wound down in December 2026. The code remains open source.
 
 Contact: jake@ailedger.dev
 EU AI Act resources: https://ailedger.dev/resources/ (Article 12 logging checklist, high-risk classifier, timeline after the Digital Omnibus, Article 27 FRIA guide)
